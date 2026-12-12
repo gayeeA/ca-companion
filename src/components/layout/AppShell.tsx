@@ -20,7 +20,7 @@ export function AppShell() {
 
   return (
     <div className="min-h-screen">
-      <aside className="fixed inset-y-0 left-0 hidden w-sidebar border-r border-outline-variant lg:block">
+      <aside className="fixed inset-y-0 left-0 hidden w-64 border-r border-outline-variant lg:block">
         <Sidebar />
       </aside>
 
@@ -32,7 +32,7 @@ export function AppShell() {
             className="absolute inset-0 bg-on-surface/40"
             onClick={() => setDrawerOpen(false)}
           />
-          <div className="relative h-full w-sidebar max-w-[85%] border-r border-outline-variant shadow-xl">
+          <div className="relative h-full w-64 max-w-[85%] border-r border-outline-variant shadow-xl">
             <button
               type="button"
               aria-label="Close navigation menu"
@@ -46,7 +46,7 @@ export function AppShell() {
         </div>
       )}
 
-      <div className="lg:pl-sidebar">
+      <div className="lg:ml-64">
         <TopBar onMenu={() => setDrawerOpen(true)} />
         <main className="mx-auto max-w-content p-4 sm:p-6">
           {error && (
